@@ -1,5 +1,3 @@
-# Após confirmar o e-mail volte para o App e efetue o Login
-
 # Política de Privacidade para o aplicativo FutOdds
 
 **Última atualização:** 21 de setembro de 2025
